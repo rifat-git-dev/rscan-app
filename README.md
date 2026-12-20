@@ -9,7 +9,7 @@ Pages, ID cards, passports and deeds. Cropped clean, saved as PDF, and fully off
 
 <br>
 
-<a href="https://github.com/rifat-git-dev/rscan-app/releases/latest"><img alt="Download RScan 1.1.0 APK" src="https://img.shields.io/badge/Download-APK-D9412A?style=for-the-badge&logo=android&logoColor=white"></a>
+<a href="https://github.com/rifat-git-dev/rscan-app/releases/latest"><img alt="Download RScan 1.2.0 APK" src="https://img.shields.io/badge/Download-APK-D9412A?style=for-the-badge&logo=android&logoColor=white"></a>
 &nbsp;
 <img alt="Works offline" src="https://img.shields.io/badge/Works-offline-1F1D1A?style=for-the-badge">
 
@@ -50,6 +50,10 @@ Every office in Bangladesh still asks for a **photocopy of your NID**, a **passp
 | 🪪 | **ID card mode** | Front, then "now turn it over", then back. Exported at real size (85.6 × 54 mm) on one A4 page |
 | 🛂 | **Passport mode** | Both open pages in a single shot, with a fold guide. Printed at 125 × 176 mm |
 | 📚 | **Book mode** | One photo of an open book becomes two pages, split down the spine |
+| 🗃️ | **Batch scan** | Tap the shutter page after page. Each page is cut to its own edges while you keep going. Tap any page at the end to fix its crop or filter |
+| 🔤 | **Extract text** | Copy the words off a page, sign or notice. Edit them, copy, share or save as .txt. English and other Latin-letter text |
+| 🕒 | **Timestamp camera** | Time, date, an optional note and your GPS position stamped on the photo, for site visits and clock-ins |
+| 🧑‍💼 | **ID photo maker** | Passport, visa, one-inch and stamp sizes, a face guide, background swap (white, blue, red…), light fix, and a print sheet: 8 on 4 × 6 in or 28 on A4, at real size |
 | 📜 | **Deed paper size** | A4, Fit-to-image, and Legal (8.5 × 14 in), the size of deeds (dolil), court papers and stamp paper |
 | 🔎 | **Searchable PDF (OCR)** | Turn it on while saving. The text layer lets you search and copy words. Works offline |
 | 🧰 | **13 PDF tools** | Merge, split, organize, rotate, compress, make searchable, repair, watermark, page numbers, protect, unlock, images → PDF, PDF → images |
@@ -58,7 +62,7 @@ Every office in Bangladesh still asks for a **photocopy of your NID**, a **passp
 | 🗂️ | **Library** | Sort, filter by type, search by name, share or open anything you saved |
 | 🌀 | **Motion that feels right** | Animated logo on launch, sliding segmented controls, a magnifier while you drag a corner |
 
-> **Offline by design.** Scanning, cropping, filters, OCR, barcodes and every PDF tool run on the phone. The manifest asks for the camera and your photos, and nothing else.
+> **Offline by design.** Scanning, cropping, filters, OCR, barcodes and every PDF tool run on the phone. The manifest asks for the camera, your photos and, only if you switch it on for a timestamp, your location. Nothing else.
 
 ---
 
@@ -103,6 +107,12 @@ flowchart LR
     <td align="center"><img src="docs/screenshots/filter.png" alt="Filters" width="200"><br><sub><b>Filters</b><br>Magic Color whitens paper and keeps the ink</sub></td>
     <td align="center"><img src="docs/screenshots/library.png" alt="Library" width="200"><br><sub><b>Library</b><br>Everything you saved, sorted and searchable</sub></td>
     <td align="center"><img src="docs/screenshots/tools.png" alt="PDF tools" width="200"><br><sub><b>PDF tools</b><br>Thirteen tools, grouped by what you want to do</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/batch_review.png" alt="Batch scan review" width="200"><br><sub><b>Batch scan</b> · new<br>Four imports, each cut to its own edges</sub></td>
+    <td align="center"><img src="docs/screenshots/extract_text.png" alt="Extracted text" width="200"><br><sub><b>Extract text</b> · new<br>Edit, copy, share or save as .txt</sub></td>
+    <td align="center"><img src="docs/screenshots/timestamp.png" alt="Timestamp camera" width="200"><br><sub><b>Timestamp</b> · new<br>Time and date on the photo, place if you want</sub></td>
+    <td align="center"><img src="docs/screenshots/id_photo.png" alt="ID photo maker" width="200"><br><sub><b>ID photo</b> · new<br>New background, light fix, print sheet</sub></td>
   </tr>
 </table>
 
@@ -152,6 +162,7 @@ Everything above still works: camera, crop, filters, OCR, barcodes and all the P
 ## 🔒 Privacy
 
 - **No internet permission.** Android itself blocks the app from going online.
+- **Location only when you ask.** The timestamp camera asks for it only when you switch on "Add where I am". It is read from the phone's GPS and written into that one photo, nowhere else.
 - **No account, no ads, no tracking.** Your scans stay in the app's own folder on your phone.
 - **Your ID stays yours.** Nothing is uploaded, ever.
 
