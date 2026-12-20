@@ -9,7 +9,7 @@ Pages, ID cards, passports and deeds. Cropped clean, saved as PDF, and fully off
 
 <br>
 
-<a href="https://github.com/rifat-git-dev/rscan-app/releases/latest"><img alt="Download RScan 1.2.0 APK" src="https://img.shields.io/badge/Download-APK-D9412A?style=for-the-badge&logo=android&logoColor=white"></a>
+<a href="https://github.com/rifat-git-dev/rscan-app/releases/latest"><img alt="Download RScan 1.3.0 APK" src="https://img.shields.io/badge/Download-APK-D9412A?style=for-the-badge&logo=android&logoColor=white"></a>
 &nbsp;
 <img alt="Works offline" src="https://img.shields.io/badge/Works-offline-1F1D1A?style=for-the-badge">
 
@@ -46,7 +46,7 @@ Every office in Bangladesh still asks for a **photocopy of your NID**, a **passp
 
 | | Feature | What you get |
 |:-:|---|---|
-| 📄 | **Page scan** | Auto edge detection, a frame you fine-tune by dragging, and Magic Color / Grayscale / B&W filters |
+| 📄 | **Page scan** | Finds the page edges even on a busy table, a frame you fine-tune by dragging, and Magic Color / Grayscale / B&W filters that even out lamp glare and shadows |
 | 🪪 | **ID card mode** | Front, then "now turn it over", then back. Exported at real size (85.6 × 54 mm) on one A4 page |
 | 🛂 | **Passport mode** | Both open pages in a single shot, with a fold guide. Printed at 125 × 176 mm |
 | 📚 | **Book mode** | One photo of an open book becomes two pages, split down the spine |
@@ -57,7 +57,8 @@ Every office in Bangladesh still asks for a **photocopy of your NID**, a **passp
 | 📜 | **Deed paper size** | A4, Fit-to-image, and Legal (8.5 × 14 in), the size of deeds (dolil), court papers and stamp paper |
 | 🔎 | **Searchable PDF (OCR)** | Turn it on while saving. The text layer lets you search and copy words. Works offline |
 | 🧰 | **13 PDF tools** | Merge, split, organize, rotate, compress, make searchable, repair, watermark, page numbers, protect, unlock, images → PDF, PDF → images |
-| 📝 | **Word & Excel** *(next update)* | Word/Excel ⇄ PDF is being rebuilt to work fully offline |
+| 🎓 | **Cover page maker** | Assignment and report covers: one student or a group, your teacher, course details and your varsity logo (background removed). Four designs, seven colours, serif or sans, A4 or Letter. Save as PDF, picture or Word |
+| 📝 | **Word & Excel** | Word → PDF keeps headings, lists, tables, pictures and Bangla text. PDF → Word joins lines back into paragraphs and reads scanned pages. Word ⇄ Excel tables, and a photo of a table → Excel |
 | 🔳 | **QR & barcode** | Point the camera, read the code, open the link or copy the text |
 | 🗂️ | **Library** | Sort, filter by type, search by name, share or open anything you saved |
 | 🌀 | **Motion that feels right** | Animated logo on launch, sliding segmented controls, a magnifier while you drag a corner |
@@ -109,10 +110,14 @@ flowchart LR
     <td align="center"><img src="docs/screenshots/tools.png" alt="PDF tools" width="200"><br><sub><b>PDF tools</b><br>Thirteen tools, grouped by what you want to do</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/batch_review.png" alt="Batch scan review" width="200"><br><sub><b>Batch scan</b> · new<br>Four imports, each cut to its own edges</sub></td>
-    <td align="center"><img src="docs/screenshots/extract_text.png" alt="Extracted text" width="200"><br><sub><b>Extract text</b> · new<br>Edit, copy, share or save as .txt</sub></td>
-    <td align="center"><img src="docs/screenshots/timestamp.png" alt="Timestamp camera" width="200"><br><sub><b>Timestamp</b> · new<br>Time and date on the photo, place if you want</sub></td>
-    <td align="center"><img src="docs/screenshots/id_photo.png" alt="ID photo maker" width="200"><br><sub><b>ID photo</b> · new<br>New background, light fix, print sheet</sub></td>
+    <td align="center"><img src="docs/screenshots/batch_review.png" alt="Batch scan review" width="200"><br><sub><b>Batch scan</b><br>Four imports, each cut to its own edges</sub></td>
+    <td align="center"><img src="docs/screenshots/extract_text.png" alt="Extracted text" width="200"><br><sub><b>Extract text</b><br>Edit, copy, share or save as .txt</sub></td>
+    <td align="center"><img src="docs/screenshots/timestamp.png" alt="Timestamp camera" width="200"><br><sub><b>Timestamp</b><br>Time and date on the photo, place if you want</sub></td>
+    <td align="center"><img src="docs/screenshots/id_photo.png" alt="ID photo maker" width="200"><br><sub><b>ID photo</b><br>New background, light fix, print sheet</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/cover.png" alt="Cover page maker" width="200"><br><sub><b>Cover page</b> · new<br>Your logo, group or single, four designs</sub></td>
+    <td></td><td></td><td></td>
   </tr>
 </table>
 
