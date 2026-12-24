@@ -19,6 +19,10 @@ Pages, ID cards, passports and deeds. Cropped clean, saved as PDF, and fully off
 
 <br><br>
 
+<a href="https://github.com/rifat-git-dev/rscan-app/releases"><img alt="Total downloads of every RScan release" src="https://img.shields.io/github/downloads/rifat-git-dev/rscan-app/total?style=for-the-badge&label=Total%20downloads&color=D9412A&labelColor=1F1D1A&cacheSeconds=3600" height="46"></a>
+
+<br><br>
+
 <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-1.9-7F52FF?logo=kotlin&logoColor=white">
 <img alt="Android 8+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white">
 <img alt="CameraX" src="https://img.shields.io/badge/CameraX-1.3-4285F4">
