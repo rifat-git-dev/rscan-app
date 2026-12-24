@@ -9,7 +9,7 @@ Pages, ID cards, passports and deeds. Cropped clean, saved as PDF, and fully off
 
 <br>
 
-<a href="https://github.com/rifat-git-dev/rscan-app/releases/latest"><img alt="Download RScan 1.3.0 APK" src="https://img.shields.io/badge/Download-APK-D9412A?style=for-the-badge&logo=android&logoColor=white"></a>
+<a href="https://github.com/rifat-git-dev/rscan-app/releases/latest"><img alt="Download RScan 1.3.1 APK" src="https://img.shields.io/badge/Download-APK-D9412A?style=for-the-badge&logo=android&logoColor=white"></a>
 &nbsp;
 <img alt="Works offline" src="https://img.shields.io/badge/Works-offline-1F1D1A?style=for-the-badge">
 
@@ -46,7 +46,7 @@ Every office in Bangladesh still asks for a **photocopy of your NID**, a **passp
 
 | | Feature | What you get |
 |:-:|---|---|
-| 📄 | **Page scan** | Finds the page edges even on a busy table, a frame you fine-tune by dragging, and Magic Color / Grayscale / B&W filters that even out lamp glare and shadows |
+| 📄 | **Page scan** | Finds the page edges even on a white table, a busy floor or with a shadow across the page, a frame you fine-tune by dragging, and Magic Color / Grayscale / B&W filters that even out lamp glare and shadows |
 | 🪪 | **ID card mode** | Front, then "now turn it over", then back. Exported at real size (85.6 × 54 mm) on one A4 page |
 | 🛂 | **Passport mode** | Both open pages in a single shot, with a fold guide. Printed at 125 × 176 mm |
 | 📚 | **Book mode** | One photo of an open book becomes two pages, split down the spine |
