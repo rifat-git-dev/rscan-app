@@ -9,7 +9,9 @@ Pages, ID cards, passports and deeds. Cropped clean, saved as PDF, and fully off
 
 <br>
 
-<a href="https://github.com/rifat-git-dev/rscan-app/releases/latest"><img alt="Android: download RScan 1.3.1 APK" src="https://img.shields.io/badge/Android-Download%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white"></a>
+<a href="https://github.com/rifat-git-dev/rscan-app/releases/latest"><img alt="Android: download RScan 1.4.0 APK" src="https://img.shields.io/badge/Android-Download%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white"></a>
+&nbsp;
+<a href="#-on-windows"><img alt="Windows: download the RScan installer" src="https://img.shields.io/badge/Windows-Download%20for%20PC-0078D4?style=for-the-badge&logo=windows&logoColor=white"></a>
 &nbsp;
 <a href="https://rifat-git-dev.github.io/rscan-app/"><img alt="iPhone: open RScan in Safari" src="https://img.shields.io/badge/iPhone-Open%20in%20Safari-0A84FF?style=for-the-badge&logo=apple&logoColor=white"></a>
 &nbsp;
@@ -26,7 +28,7 @@ Pages, ID cards, passports and deeds. Cropped clean, saved as PDF, and fully off
 
 <br><br>
 
-[What it fixes](#-the-problem) · [Features](#-what-it-does) · [How a scan flows](#-how-a-scan-flows) · [Screens](#-screens) · [Real size, proven](#-real-size-proven) · [Try it](#-try-it-in-two-minutes) · [iPhone](#-on-iphone) · [Privacy](#-privacy)
+[What it fixes](#-the-problem) · [Features](#-what-it-does) · [How a scan flows](#-how-a-scan-flows) · [Screens](#-screens) · [Real size, proven](#-real-size-proven) · [Try it](#-try-it-in-two-minutes) · [iPhone](#-on-iphone) · [Windows](#-on-windows) · [Privacy](#-privacy)
 
 </div>
 
@@ -59,8 +61,8 @@ Every office in Bangladesh still asks for a **photocopy of your NID**, a **passp
 | 📜 | **Deed paper size** | A4, Fit-to-image, and Legal (8.5 × 14 in), the size of deeds (dolil), court papers and stamp paper |
 | 🔎 | **Searchable PDF (OCR)** | Turn it on while saving. The text layer lets you search and copy words. Works offline |
 | 🧰 | **13 PDF tools** | Merge, split, organize, rotate, compress, make searchable, repair, watermark, page numbers, protect, unlock, images → PDF, PDF → images |
-| 🎓 | **Cover page maker** | Assignment and report covers: one student or a group, your teacher, course details and your varsity logo (background removed). Four designs, seven colours, serif or sans, A4 or Letter. Save as PDF, picture or Word |
-| 📝 | **Word & Excel** | Word → PDF keeps headings, lists, tables, pictures and Bangla text. PDF → Word joins lines back into paragraphs and reads scanned pages. Word ⇄ Excel tables, and a photo of a table → Excel |
+| 🎓 | **Cover page maker** | Assignment and report covers: one student or a group, your teacher, course details and your varsity logo (background removed). Four designs, seven colours, Times New Roman or Calibri, A4 or Letter. Save as PDF, picture or Word |
+| 📝 | **Word & Excel** | Word → PDF keeps headings, lists, tables, pictures and Bangla text. PDF → Word joins lines back into paragraphs and reads scanned pages. Word ⇄ Excel tables, and a photo of a table → Excel. Pick Times New Roman or Calibri for the Word files it makes |
 | 🔳 | **QR & barcode** | Point the camera, read the code, open the link or copy the text |
 | 🗂️ | **Library** | Sort, filter by type, search by name, share or open anything you saved |
 | 🌀 | **Motion that feels right** | Animated logo on launch, sliding segmented controls, a magnifier while you drag a corner |
@@ -172,7 +174,17 @@ There is no App Store download. RScan for iPhone runs in Safari and can sit on y
 2. Tap **Share**, then **Add to Home Screen**.
 3. Open it from the Home Screen and allow the camera.
 
-After the first visit it works with no internet. The iPhone version is the everyday scanner: live camera with auto capture, single and batch mode, import from Photos, crop with a magnifier, five looks, page order, and sharing as PDF or JPG. It uses the same page finder as the Android app. The ID card, passport, deed, cover page and Office tools are on Android only for now.
+After the first visit it works with no internet. It has the same tools and the same look as the Android app: every camera mode, the Library and History, the cover page and ID photo makers, all the PDF tools, and the Word and Excel converters. What it can't do yet: it has no face finder in the ID photo maker (you place the face in the oval yourself), and text reading covers English and other Latin-letter languages only.
+
+### <img src="https://cdn.simpleicons.org/windows/0078D4" width="18" alt=""> On Windows
+
+RScan also runs on a Windows PC, with the same tools. Pick one way:
+
+- **Installer.** From the [latest release](https://github.com/rifat-git-dev/rscan-app/releases/latest), download **RScan-Setup-1.4.0.exe** and run it. It adds RScan to the Start menu and the desktop.
+- **No install.** Download **RScan-Portable-1.4.0.exe** from the same page and just open it, from a pen drive if you like.
+- **From the browser.** Open [rifat-git-dev.github.io/rscan-app](https://rifat-git-dev.github.io/rscan-app/) in Edge or Chrome and click the install icon at the right end of the address bar. This copy updates itself.
+
+The download isn't signed by a paid certificate yet, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**. On a PC you can drag files onto the window to add them, and a webcam works as the scanner camera.
 
 ---
 
@@ -182,12 +194,14 @@ After the first visit it works with no internet. The iPhone version is the every
 - **Location only when you ask.** The timestamp camera asks for it only when you switch on "Add where I am". It is read from the phone's GPS and written into that one photo, nowhere else.
 - **No account, no ads, no tracking.** Your scans stay in the app's own folder on your phone.
 - **Your ID stays yours.** Nothing is uploaded, ever.
-- **Same on iPhone.** The web app keeps scans in Safari's storage on the phone. Nothing is sent to any server; the site only delivers the app itself.
+- **Same on iPhone and Windows.** The iPhone and PC versions keep scans on the device. Nothing is sent to any server; the website only delivers the app itself.
 
 <details>
 <summary><b>📚 Built with</b></summary>
 
-Kotlin · CameraX · ML Kit (on-device text and barcode recognition) · iText 7 · Material Components
+Kotlin · CameraX · ML Kit (on-device text and barcode recognition) · iText 7 · Material Components. The iPhone and Windows versions are TypeScript, with pdf.js, pdf-lib, Tesseract.js and ZXing, and the Windows app is wrapped with Electron.
+
+Times New Roman and Calibri are shown with free look-alikes that have the same letter widths: [Tinos](https://github.com/googlefonts/tinos) and [Carlito](https://github.com/googlefonts/carlito) (renamed RScan Office Sans in the app), both under the SIL Open Font License.
 
 </details>
 **Saved files:** `Android/data/com.rscan.app/files/RScan/` (and a copy in Downloads if you turn that on).
