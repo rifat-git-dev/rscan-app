@@ -9,7 +9,9 @@ Pages, ID cards, passports and deeds. Cropped clean, saved as PDF, and fully off
 
 <br>
 
-<a href="https://github.com/rifat-git-dev/rscan-app/releases/latest"><img alt="Download RScan 1.3.1 APK" src="https://img.shields.io/badge/Download-APK-D9412A?style=for-the-badge&logo=android&logoColor=white"></a>
+<a href="https://github.com/rifat-git-dev/rscan-app/releases/latest"><img alt="Android: download RScan 1.3.1 APK" src="https://img.shields.io/badge/Android-Download%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white"></a>
+&nbsp;
+<a href="https://rifat-git-dev.github.io/rscan-app/"><img alt="iPhone: open RScan in Safari" src="https://img.shields.io/badge/iPhone-Open%20in%20Safari-0A84FF?style=for-the-badge&logo=apple&logoColor=white"></a>
 &nbsp;
 <img alt="Works offline" src="https://img.shields.io/badge/Works-offline-1F1D1A?style=for-the-badge">
 
@@ -24,7 +26,7 @@ Pages, ID cards, passports and deeds. Cropped clean, saved as PDF, and fully off
 
 <br><br>
 
-[What it fixes](#-the-problem) · [Features](#-what-it-does) · [How a scan flows](#-how-a-scan-flows) · [Screens](#-screens) · [Real size, proven](#-real-size-proven) · [Try it](#-try-it-in-two-minutes) · [Privacy](#-privacy)
+[What it fixes](#-the-problem) · [Features](#-what-it-does) · [How a scan flows](#-how-a-scan-flows) · [Screens](#-screens) · [Real size, proven](#-real-size-proven) · [Try it](#-try-it-in-two-minutes) · [iPhone](#-on-iphone) · [Privacy](#-privacy)
 
 </div>
 
@@ -162,6 +164,16 @@ Print at **100% / Actual size** (not "Fit to page") and the copy matches the ori
 Everything above still works: camera, crop, filters, OCR, barcodes and all the PDF tools. The app does not even ask for internet permission. The only optional extra that needs a one-time download is <b>Smart</b> scan (Google's document scanner, installed through Play Services). Without it, the normal camera still finds the edges by itself.
 </details>
 
+### <img src="https://cdn.simpleicons.org/apple/0A84FF" width="18" alt=""> On iPhone
+
+There is no App Store download. RScan for iPhone runs in Safari and can sit on your Home Screen like any other app.
+
+1. Open **[rifat-git-dev.github.io/rscan-app](https://rifat-git-dev.github.io/rscan-app/)** in **Safari**.
+2. Tap **Share**, then **Add to Home Screen**.
+3. Open it from the Home Screen and allow the camera.
+
+After the first visit it works with no internet. The iPhone version is the everyday scanner: live camera with auto capture, single and batch mode, import from Photos, crop with a magnifier, five looks, page order, and sharing as PDF or JPG. It uses the same page finder as the Android app. The ID card, passport, deed, cover page and Office tools are on Android only for now.
+
 ---
 
 ## 🔒 Privacy
@@ -170,6 +182,7 @@ Everything above still works: camera, crop, filters, OCR, barcodes and all the P
 - **Location only when you ask.** The timestamp camera asks for it only when you switch on "Add where I am". It is read from the phone's GPS and written into that one photo, nowhere else.
 - **No account, no ads, no tracking.** Your scans stay in the app's own folder on your phone.
 - **Your ID stays yours.** Nothing is uploaded, ever.
+- **Same on iPhone.** The web app keeps scans in Safari's storage on the phone. Nothing is sent to any server; the site only delivers the app itself.
 
 <details>
 <summary><b>📚 Built with</b></summary>
