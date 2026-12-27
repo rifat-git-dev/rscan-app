@@ -17,7 +17,7 @@ Pages, ID cards, passports and deeds. Cropped clean, saved as PDF, and fully off
 <br>
 
 <a href="https://github.com/rifat-git-dev/rscan-app/releases/download/v1.4.1/RScan-1.4.1.apk"><img alt="Download for Android" height="42" src="https://img.shields.io/badge/Download-Android%20(APK%2C%20100%20MB)-3DDC84?style=for-the-badge&logo=android&logoColor=white"></a>
-<a href="https://github.com/rifat-git-dev/rscan-app/releases/download/v1.4.0/RScan-Setup-1.4.0.exe"><img alt="Download for Windows" height="42" src="https://img.shields.io/badge/Download-Windows%20(setup%2C%20117%20MB)-0078D4?style=for-the-badge&logo=windows&logoColor=white"></a>
+<a href="https://github.com/rifat-git-dev/rscan-app/releases/download/v1.4.1/RScan-Setup-1.4.1.exe"><img alt="Download for Windows" height="42" src="https://img.shields.io/badge/Download-Windows%20(setup%2C%20117%20MB)-0078D4?style=for-the-badge&logo=windows&logoColor=white"></a>
 <a href="https://rifat-git-dev.github.io/rscan-app/"><img alt="Open the iPhone and web app" height="42" src="https://img.shields.io/badge/Open-iPhone%20and%20web%20app-0A84FF?style=for-the-badge&logo=apple&logoColor=white"></a>
 
 <br><br>
@@ -114,8 +114,8 @@ Every office in Bangladesh still asks for a **photocopy of your NID**, a **passp
 |:-:|---|
 | 🛠️ | **No more crash on big pictures.** Phones with 48 MP cameras, and pages made by PDF → images, made pictures too big for Android to draw. RScan now shrinks them for the screen first |
 | 🪶 | **Smaller files, same look.** PDF → images saves at quality 90 instead of 100 and stops at 4200 px (300 dpi on A4 is 3508 px). A test page went from 3.9 MB to 1.4 MB, and the pictures still match at SSIM 0.999 |
-| 📂 | **Open with RScan.** PDFs and pictures can be opened in RScan from any file manager, and shared to it |
-| ➕ | **Add pages.** The Review screen has a clear **Add pages** button: take more photos or pick them from the gallery |
+| 📂 | **Open with RScan.** PDFs and pictures can be opened in RScan from any file manager on Android, and from "Open with" on Windows (it never takes over your default app). On a PC, the browser-installed RScan can open them too |
+| ➕ | **Add pages.** The Review screen has a clear **Add pages** button: take more photos or pick them from the gallery. On iPhone and PC too |
 | 🎯 | **Steadier batch edges.** When the photo finds a smaller shape inside the page, such as a table, RScan keeps the outline you saw on screen. Auto capture waits a little longer for the page to be still |
 
 New in 1.4.0: Times New Roman and Calibri, and the Windows version.
@@ -231,8 +231,8 @@ After the first visit it works with no internet. It has the same tools and the s
 
 RScan also runs on a Windows PC, with the same tools. Pick one way:
 
-- **Installer.** Download **[RScan-Setup-1.4.0.exe](https://github.com/rifat-git-dev/rscan-app/releases/download/v1.4.0/RScan-Setup-1.4.0.exe)** and run it. It adds RScan to the Start menu and the desktop.
-- **No install.** Download **[RScan-Portable-1.4.0.exe](https://github.com/rifat-git-dev/rscan-app/releases/download/v1.4.0/RScan-Portable-1.4.0.exe)** and just open it, from a pen drive if you like.
+- **Installer.** Download **[RScan-Setup-1.4.1.exe](https://github.com/rifat-git-dev/rscan-app/releases/download/v1.4.1/RScan-Setup-1.4.1.exe)** and run it. It adds RScan to the Start menu and the desktop.
+- **No install.** Download **[RScan-Portable-1.4.1.exe](https://github.com/rifat-git-dev/rscan-app/releases/download/v1.4.1/RScan-Portable-1.4.1.exe)** and just open it, from a pen drive if you like.
 - **From the browser.** Open [rifat-git-dev.github.io/rscan-app](https://rifat-git-dev.github.io/rscan-app/) in Edge or Chrome and click the install icon at the right end of the address bar. This copy updates itself.
 
 The download isn't signed by a paid certificate yet, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**. On a PC you can drag files onto the window to add them, and a webcam works as the scanner camera.
@@ -244,8 +244,8 @@ The download isn't signed by a paid certificate yet, so Windows may show "Window
 | For | File | Size | How |
 |---|---|--:|---|
 | Android 8 and newer | [**RScan-1.4.1.apk**](https://github.com/rifat-git-dev/rscan-app/releases/download/v1.4.1/RScan-1.4.1.apk) | 100&nbsp;MB | Open it and allow "install unknown apps" when Android asks. It installs over any older RScan and keeps your files |
-| Windows 10/11, installer | [**RScan-Setup-1.4.0.exe**](https://github.com/rifat-git-dev/rscan-app/releases/download/v1.4.0/RScan-Setup-1.4.0.exe) | 117&nbsp;MB | Run it. Adds Start menu and desktop icons |
-| Windows 10/11, no install | [**RScan-Portable-1.4.0.exe**](https://github.com/rifat-git-dev/rscan-app/releases/download/v1.4.0/RScan-Portable-1.4.0.exe) | 106&nbsp;MB | Runs from any folder or a pen drive |
+| Windows 10/11, installer | [**RScan-Setup-1.4.1.exe**](https://github.com/rifat-git-dev/rscan-app/releases/download/v1.4.1/RScan-Setup-1.4.1.exe) | 117&nbsp;MB | Run it. Adds Start menu and desktop icons |
+| Windows 10/11, no install | [**RScan-Portable-1.4.1.exe**](https://github.com/rifat-git-dev/rscan-app/releases/download/v1.4.1/RScan-Portable-1.4.1.exe) | 106&nbsp;MB | Runs from any folder or a pen drive |
 | iPhone, iPad, any browser | [**rifat-git-dev.github.io/rscan-app**](https://rifat-git-dev.github.io/rscan-app/) | – | Safari → Share → **Add to Home Screen** |
 
 Windows may say "Windows protected your PC" because the files aren't signed with a paid certificate yet. Download them only from this page and compare the fingerprint below. If it matches, choose **More info**, then **Run anyway**.
@@ -255,8 +255,8 @@ Windows may say "Windows protected your PC" because the files aren't signed with
 
 ```
 47762ae78568a69ba71b834dcd5092e385ed0f3f7aecc95ed5a0162e412bad9d  RScan-1.4.1.apk
-0730a9db36bf45930eaa9250bd8a61036eef7897552ce3a65cd16853327ddc89  RScan-Setup-1.4.0.exe
-3fb73e0e89327c16d67a0c48fbd3a5dbbc687db33de87ffa100eae24412d400e  RScan-Portable-1.4.0.exe
+827f5e5ab664e4c5a25ad45c5e0d828c3377b7e770228051fe6a224b482fc3c4  RScan-Setup-1.4.1.exe
+9f0b2313c172e0c8d9b1a28ba75150bbe6a430dc832d69ab21b5d937079a4b90  RScan-Portable-1.4.1.exe
 ```
 
 On Windows: `Get-FileHash file.exe`. On Linux or a Mac: `sha256sum file`.
@@ -273,9 +273,10 @@ What was checked for this version, and how.
 |---|---|
 | **Real phone** | POCO M2 Pro, Android 12: the 4958 × 7008 px page that used to crash RScan opens and shows clearly. RScan is listed for opening PDFs and pictures and in the Share list |
 | **Android 15 emulator** | Batch of two shots, then **Add pages** from the gallery with the big page: it joins as page 3 and opens in Crop without a crash |
+| **Web app** | PDF → images on an A2 page: 2971 × 4200 px, 1.2 MB. Photo import, crop, filter and the new **Add pages** button in the browser |
 | **File size** | The same page saved four ways and compared pixel by pixel: quality 90 at 4200 px is 1.4 MB instead of 3.9 MB, and matches the original at SSIM 0.999 |
 | **Fonts (1.4.0)** | Word → PDF with Times New Roman and Calibri in regular, bold and italic, offline. PDF → Word writes the font you chose |
-| **Windows app (1.4.0)** | Installed silently, opened, read text from a photo, made and showed a PDF, then removed cleanly |
+| **Windows app** | 1.4.1: installed silently; RScan joined "Open with" for PDF, JPG and PNG while the default app stayed the same; a PDF and a picture opened straight in the viewer; uninstalling removed every entry. 1.4.0: read text from a photo, made and showed a PDF |
 | **Real size** | ID card and passport PDFs measured with PyMuPDF: 85.6 × 54.0 mm and 125.0 × 176.0 mm |
 
 ---
